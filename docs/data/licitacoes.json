@@ -1,13 +1,13 @@
 {
- "atualizadoEm": "2026-11-28T22:45:41-03:00",
+ "atualizadoEm": "2026-11-29T15:35:52-03:00",
  "ultimaColeta": {
-  "de": "20261126",
-  "ate": "20261128",
+  "de": "20261127",
+  "ate": "20261129",
   "modalidades": [
    6,
    8
   ],
-  "encontrados": 35,
+  "encontrados": 18,
   "falhas": []
  },
  "retencaoDias": 30,
@@ -16,7 +16,7 @@
    "nome": "Franca",
    "ibge": "3516200",
    "uf": "SP",
-   "total": 177
+   "total": 176
   },
   {
    "nome": "Cristais Paulista",
@@ -6025,34 +6025,6 @@
    "urlPncp": "https://pncp.gov.br/app/editais/47987136000109/2026/405",
    "ano": 2026,
    "sequencial": 405
-  },
-  {
-   "id": "54157748000121-1-000087/2026",
-   "municipio": "Franca",
-   "ibge": "3516200",
-   "uf": "SP",
-   "orgao": "FACULDADE DE DIREITO DE FRANCA",
-   "cnpj": "54157748000121",
-   "unidade": "FACULDADE DE DIREITO DE FRANCA",
-   "objeto": "TAÇAS AULA DA SAUDADE",
-   "modalidade": "Dispensa",
-   "modalidadeId": 8,
-   "modoDisputa": "Não se aplica",
-   "numeroCompra": "08364",
-   "processo": "0340/2026",
-   "valorEstimado": 3206.0,
-   "valorHomologado": null,
-   "publicacao": "2026-10-30T10:30:29",
-   "abertura": null,
-   "encerramento": null,
-   "atualizacao": "2026-10-30T10:30:29",
-   "situacao": "Divulgada no PNCP",
-   "srp": false,
-   "amparoLegal": "Lei 14.133/2021, Art. 75, II",
-   "linkOrigem": null,
-   "urlPncp": "https://pncp.gov.br/app/editais/54157748000121/2026/87",
-   "ano": 2026,
-   "sequencial": 87
   },
   {
    "id": "17894072000122-1-000056/2026",
