@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-29T15:35:52-03:00",
+ "atualizadoEm": "2026-11-29T23:20:03-03:00",
  "ultimaColeta": {
   "de": "20261127",
   "ate": "20261129",
@@ -16,7 +16,7 @@
    "nome": "Franca",
    "ibge": "3516200",
    "uf": "SP",
-   "total": 176
+   "total": 175
   },
   {
    "nome": "Cristais Paulista",
@@ -5969,34 +5969,6 @@
    "urlPncp": "https://pncp.gov.br/app/editais/47987136000109/2026/407",
    "ano": 2026,
    "sequencial": 407
-  },
-  {
-   "id": "47987136000109-1-000406/2026",
-   "municipio": "Franca",
-   "ibge": "3516200",
-   "uf": "SP",
-   "orgao": "CENTRO UNIVERSITARIO MUNICIPAL DE FRANCA",
-   "cnpj": "47987136000109",
-   "unidade": "CENTRO UNIVERSITARIO DE FRANCA",
-   "objeto": "AQUISIÇÃO DE BOMBONS PARA DINÂMICAS DE INTEGRAÇÃO NA SEMANA DO EMPREENDEDOR DA OFICINA DE INOVAÇÃO DA IMPERA",
-   "modalidade": "Dispensa",
-   "modalidadeId": 8,
-   "modoDisputa": "Dispensa Com Disputa",
-   "numeroCompra": "00300",
-   "processo": "00419/2026",
-   "valorEstimado": 129.6,
-   "valorHomologado": null,
-   "publicacao": "2026-10-30T18:06:32",
-   "abertura": "2026-10-26T17:59:39",
-   "encerramento": "2026-10-30T18:00:43",
-   "atualizacao": "2026-10-30T18:06:32",
-   "situacao": "Divulgada no PNCP",
-   "srp": false,
-   "amparoLegal": "Lei 14.133/2021, Art. 75, II",
-   "linkOrigem": null,
-   "urlPncp": "https://pncp.gov.br/app/editais/47987136000109/2026/406",
-   "ano": 2026,
-   "sequencial": 406
   },
   {
    "id": "47987136000109-1-000405/2026",
