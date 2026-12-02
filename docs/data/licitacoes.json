@@ -1,14 +1,19 @@
 {
- "atualizadoEm": "2026-12-01T06:39:51-03:00",
+ "atualizadoEm": "2026-12-02T04:43:34-03:00",
  "ultimaColeta": {
-  "de": "20261129",
-  "ate": "20261201",
+  "de": "20261130",
+  "ate": "20261202",
   "modalidades": [
    6,
    8
   ],
-  "encontrados": 15,
-  "falhas": []
+  "encontrados": 0,
+  "falhas": [
+   "MG mod 6 20261130-20261202: parou na página 1/1 (falhou após 5 tentativas (HTTP 503): https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261130&dataFinal=20261202&codigoModalidadeContratacao=6&uf=MG&pagina=1&tamanhoPagina=50)",
+   "MG mod 8 20261130-20261202: parou na página 1/1 (falhou após 5 tentativas (HTTP 503): https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261130&dataFinal=20261202&codigoModalidadeContratacao=8&uf=MG&pagina=1&tamanhoPagina=50)",
+   "SP mod 6 20261130-20261202: parou na página 1/1 (falhou após 5 tentativas (HTTP 503): https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261130&dataFinal=20261202&codigoModalidadeContratacao=6&uf=SP&pagina=1&tamanhoPagina=50)",
+   "SP mod 8 20261130-20261202: parou na página 1/1 (falhou após 5 tentativas (HTTP 503): https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261130&dataFinal=20261202&codigoModalidadeContratacao=8&uf=SP&pagina=1&tamanhoPagina=50)"
+  ]
  },
  "retencaoDias": 30,
  "municipios": [
