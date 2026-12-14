@@ -1,13 +1,13 @@
 {
- "atualizadoEm": "2026-12-13T22:39:32-03:00",
+ "atualizadoEm": "2026-12-14T06:16:39-03:00",
  "ultimaColeta": {
-  "de": "20261211",
-  "ate": "20261213",
+  "de": "20261212",
+  "ate": "20261214",
   "modalidades": [
    6,
    8
   ],
-  "encontrados": 10,
+  "encontrados": 0,
   "falhas": []
  },
  "retencaoDias": 30,
