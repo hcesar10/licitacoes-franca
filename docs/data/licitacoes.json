@@ -1,19 +1,14 @@
 {
- "atualizadoEm": "2026-12-19T20:39:33-03:00",
+ "atualizadoEm": "2026-12-20T12:36:18-03:00",
  "ultimaColeta": {
-  "de": "20261217",
-  "ate": "20261219",
+  "de": "20261218",
+  "ate": "20261220",
   "modalidades": [
    6,
    8
   ],
-  "encontrados": 0,
-  "falhas": [
-   "MG mod 6 20261217-20261219: parou na página 1/1 (falhou após 5 tentativas (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1081)>): https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261217&dataFinal=20261219&codigoModalidadeContratacao=6&uf=MG&pagina=1&tamanhoPagina=50)",
-   "MG mod 8 20261217-20261219: parou na página 1/1 (falhou após 5 tentativas (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1081)>): https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261217&dataFinal=20261219&codigoModalidadeContratacao=8&uf=MG&pagina=1&tamanhoPagina=50)",
-   "SP mod 6 20261217-20261219: parou na página 1/1 (falhou após 5 tentativas (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1081)>): https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261217&dataFinal=20261219&codigoModalidadeContratacao=6&uf=SP&pagina=1&tamanhoPagina=50)",
-   "SP mod 8 20261217-20261219: parou na página 1/1 (falhou após 5 tentativas (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1081)>): https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261217&dataFinal=20261219&codigoModalidadeContratacao=8&uf=SP&pagina=1&tamanhoPagina=50)"
-  ]
+  "encontrados": 13,
+  "falhas": []
  },
  "retencaoDias": 30,
  "municipios": [
@@ -51,7 +46,7 @@
    "nome": "Itirapuã",
    "ibge": "3523701",
    "uf": "SP",
-   "total": 23
+   "total": 22
   },
   {
    "nome": "Ibiraci",
@@ -5302,34 +5297,6 @@
    "urlPncp": "https://pncp.gov.br/app/editais/45317955000105/2026/161",
    "ano": 2026,
    "sequencial": 161
-  },
-  {
-   "id": "45317955000105-1-000160/2026",
-   "municipio": "Itirapuã",
-   "ibge": "3523701",
-   "uf": "SP",
-   "orgao": "MUNICIPIO DE ITIRAPUA",
-   "cnpj": "45317955000105",
-   "unidade": "Prefeitura Municipal de Itirapuã",
-   "objeto": "Aquisição de materiais elétricos, incluindo pisca-piscas de LED, rabichos e demais itens destinados à decoração e iluminação natalina de espaços públicos do Município de Itirapuã/SP, para a realização do evento “Natal Iluminado”, em razão da necessid",
-   "modalidade": "Dispensa",
-   "modalidadeId": 8,
-   "modoDisputa": "Não se aplica",
-   "numeroCompra": "2625",
-   "processo": "2625/2026",
-   "valorEstimado": 5195.0,
-   "valorHomologado": 5195.0,
-   "publicacao": "2026-11-20T01:21:28",
-   "abertura": null,
-   "encerramento": null,
-   "atualizacao": "2026-11-20T01:21:28",
-   "situacao": "Divulgada no PNCP",
-   "srp": false,
-   "amparoLegal": "Lei 14.133/2021, Art. 75, II",
-   "linkOrigem": null,
-   "urlPncp": "https://pncp.gov.br/app/editais/45317955000105/2026/160",
-   "ano": 2026,
-   "sequencial": 160
   },
   {
    "id": "54157748000121-1-000097/2026",
