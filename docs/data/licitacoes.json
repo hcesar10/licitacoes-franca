@@ -1,13 +1,13 @@
 {
- "atualizadoEm": "2026-12-20T21:02:54-03:00",
+ "atualizadoEm": "2026-12-21T16:43:15-03:00",
  "ultimaColeta": {
-  "de": "20261218",
-  "ate": "20261220",
+  "de": "20261219",
+  "ate": "20261221",
   "modalidades": [
    6,
    8
   ],
-  "encontrados": 13,
+  "encontrados": 3,
   "falhas": []
  },
  "retencaoDias": 30,
@@ -16,7 +16,7 @@
    "nome": "Franca",
    "ibge": "3516200",
    "uf": "SP",
-   "total": 157
+   "total": 158
   },
   {
    "nome": "Cristais Paulista",
@@ -46,7 +46,7 @@
    "nome": "Itirapuã",
    "ibge": "3523701",
    "uf": "SP",
-   "total": 22
+   "total": 23
   },
   {
    "nome": "Ibiraci",
@@ -62,6 +62,62 @@
   }
  ],
  "licitacoes": [
+  {
+   "id": "46374500000194-1-000118/2027",
+   "municipio": "Franca",
+   "ibge": "3516200",
+   "uf": "SP",
+   "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+   "cnpj": "46374500000194",
+   "unidade": "ESP-DEPTO.REG.SAUDE - DRS-VIII FRANCA",
+   "objeto": "Aquisição de materiais diversos para atender a demandas judiciais do Departamento Regional de Saúde de Franca.",
+   "modalidade": "Pregão - Eletrônico",
+   "modalidadeId": 6,
+   "modoDisputa": "Aberto-Fechado",
+   "numeroCompra": "70",
+   "processo": "024.00140972/2026-04",
+   "valorEstimado": 0.0,
+   "valorHomologado": null,
+   "publicacao": "2026-12-21T12:07:48",
+   "abertura": "2026-12-22T08:00:00",
+   "encerramento": "2027-01-07T09:00:00",
+   "atualizacao": "2026-12-21T12:07:48",
+   "situacao": "Divulgada no PNCP",
+   "srp": false,
+   "amparoLegal": "Lei 14.133/2021, Art. 28, I",
+   "linkOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09012505000702027",
+   "urlPncp": "https://pncp.gov.br/app/editais/46374500000194/2027/118",
+   "ano": 2027,
+   "sequencial": 118
+  },
+  {
+   "id": "45317955000105-1-000184/2026",
+   "municipio": "Itirapuã",
+   "ibge": "3523701",
+   "uf": "SP",
+   "orgao": "MUNICIPIO DE ITIRAPUA",
+   "cnpj": "45317955000105",
+   "unidade": "Prefeitura Municipal de Itirapuã",
+   "objeto": "AQUISIÇÃO DE CAPAS DE CHUVA AMARELA",
+   "modalidade": "Dispensa",
+   "modalidadeId": 8,
+   "modoDisputa": "Não se aplica",
+   "numeroCompra": "2829",
+   "processo": "2829/2026",
+   "valorEstimado": 760.0,
+   "valorHomologado": null,
+   "publicacao": "2026-12-21T10:21:00",
+   "abertura": null,
+   "encerramento": null,
+   "atualizacao": "2026-12-21T10:21:00",
+   "situacao": "Divulgada no PNCP",
+   "srp": false,
+   "amparoLegal": "Lei 14.133/2021, Art. 75, II",
+   "linkOrigem": null,
+   "urlPncp": "https://pncp.gov.br/app/editais/45317955000105/2026/184",
+   "ano": 2026,
+   "sequencial": 184
+  },
   {
    "id": "50486802000121-1-000021/2026",
    "municipio": "Cristais Paulista",
