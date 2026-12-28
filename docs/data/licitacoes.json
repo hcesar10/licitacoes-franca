@@ -1,13 +1,13 @@
 {
- "atualizadoEm": "2026-12-27T21:26:48-03:00",
+ "atualizadoEm": "2026-12-28T17:40:41-03:00",
  "ultimaColeta": {
-  "de": "20261225",
-  "ate": "20261227",
+  "de": "20261226",
+  "ate": "20261228",
   "modalidades": [
    6,
    8
   ],
-  "encontrados": 0,
+  "encontrados": 2,
   "falhas": []
  },
  "retencaoDias": 30,
@@ -16,7 +16,7 @@
    "nome": "Franca",
    "ibge": "3516200",
    "uf": "SP",
-   "total": 160
+   "total": 161
   },
   {
    "nome": "Cristais Paulista",
@@ -46,7 +46,7 @@
    "nome": "Itirapuã",
    "ibge": "3523701",
    "uf": "SP",
-   "total": 20
+   "total": 21
   },
   {
    "nome": "Ibiraci",
@@ -62,6 +62,62 @@
   }
  ],
  "licitacoes": [
+  {
+   "id": "45317955000105-1-000189/2026",
+   "municipio": "Itirapuã",
+   "ibge": "3523701",
+   "uf": "SP",
+   "orgao": "MUNICIPIO DE ITIRAPUA",
+   "cnpj": "45317955000105",
+   "unidade": "Prefeitura Municipal de Itirapuã",
+   "objeto": "Aquisição de 02 (dois) bebedouros industriais, com capacidade de 100 litros e 03 (três) torneiras cada, destinados ao atendimento das necessidades do projeto CAEE.",
+   "modalidade": "Dispensa",
+   "modalidadeId": 8,
+   "modoDisputa": "Não se aplica",
+   "numeroCompra": "2896",
+   "processo": "2896/2026",
+   "valorEstimado": 7176.21,
+   "valorHomologado": null,
+   "publicacao": "2026-12-28T09:01:21",
+   "abertura": null,
+   "encerramento": null,
+   "atualizacao": "2026-12-28T09:01:21",
+   "situacao": "Divulgada no PNCP",
+   "srp": false,
+   "amparoLegal": "Lei 14.133/2021, Art. 75, II",
+   "linkOrigem": null,
+   "urlPncp": "https://pncp.gov.br/app/editais/45317955000105/2026/189",
+   "ano": 2026,
+   "sequencial": 189
+  },
+  {
+   "id": "47970769000104-1-000669/2026",
+   "municipio": "Franca",
+   "ibge": "3516200",
+   "uf": "SP",
+   "orgao": "MUNICIPIO DE FRANCA",
+   "cnpj": "47970769000104",
+   "unidade": "SECRETARIA MUN. DE SAÚDE",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA  EM LOCAÇÃO DE VENTILADORES PULMONARES.",
+   "modalidade": "Dispensa",
+   "modalidadeId": 8,
+   "modoDisputa": "Não se aplica",
+   "numeroCompra": "00140",
+   "processo": "46053/2026",
+   "valorEstimado": 498220.8,
+   "valorHomologado": null,
+   "publicacao": "2026-12-28T08:58:35",
+   "abertura": null,
+   "encerramento": null,
+   "atualizacao": "2026-12-28T08:58:35",
+   "situacao": "Divulgada no PNCP",
+   "srp": false,
+   "amparoLegal": "Lei 14.133/2021, Art. 75, VIII",
+   "linkOrigem": null,
+   "urlPncp": "https://pncp.gov.br/app/editais/47970769000104/2026/669",
+   "ano": 2026,
+   "sequencial": 669
+  },
   {
    "id": "45317955000105-1-000188/2026",
    "municipio": "Itirapuã",
