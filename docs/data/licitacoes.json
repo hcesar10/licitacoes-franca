@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T13:51:24-03:00",
+ "atualizadoEm": "2026-12-27T21:26:48-03:00",
  "ultimaColeta": {
   "de": "20261225",
   "ate": "20261227",
@@ -40,13 +40,13 @@
    "nome": "Patrocínio Paulista",
    "ibge": "3536307",
    "uf": "SP",
-   "total": 10
+   "total": 9
   },
   {
    "nome": "Itirapuã",
    "ibge": "3523701",
    "uf": "SP",
-   "total": 21
+   "total": 20
   },
   {
    "nome": "Ibiraci",
@@ -4515,34 +4515,6 @@
    "sequencial": 619
   },
   {
-   "id": "45317955000105-1-000165/2026",
-   "municipio": "Itirapuã",
-   "ibge": "3523701",
-   "uf": "SP",
-   "orgao": "MUNICIPIO DE ITIRAPUA",
-   "cnpj": "45317955000105",
-   "unidade": "Prefeitura Municipal de Itirapuã",
-   "objeto": "Contratação de empresa para locação de enfeites e adereços metálicos natalinos, destinados à decoração de Praça Pública para a realização do evento \"NATAL ILUMINADO 2026\" no município de Itirapuã-SP>",
-   "modalidade": "Dispensa",
-   "modalidadeId": 8,
-   "modoDisputa": "Não se aplica",
-   "numeroCompra": "2580",
-   "processo": "2580/2026",
-   "valorEstimado": 10250.0,
-   "valorHomologado": null,
-   "publicacao": "2026-11-27T15:02:09",
-   "abertura": null,
-   "encerramento": null,
-   "atualizacao": "2026-11-27T15:02:09",
-   "situacao": "Divulgada no PNCP",
-   "srp": false,
-   "amparoLegal": "Lei 14.133/2021, Art. 75, II",
-   "linkOrigem": null,
-   "urlPncp": "https://pncp.gov.br/app/editais/45317955000105/2026/165",
-   "ano": 2026,
-   "sequencial": 165
-  },
-  {
    "id": "48031918000124-1-003621/2026",
    "municipio": "Franca",
    "ibge": "3516200",
@@ -4597,34 +4569,6 @@
    "urlPncp": "https://pncp.gov.br/app/editais/48031918000124/2026/3620",
    "ano": 2026,
    "sequencial": 3620
-  },
-  {
-   "id": "50486778000120-1-000001/2024",
-   "municipio": "Patrocínio Paulista",
-   "ibge": "3536307",
-   "uf": "SP",
-   "orgao": "CAMARA MUNICIPAL DE PATROCINIO PAULISTA",
-   "cnpj": "50486778000120",
-   "unidade": "COMPRAS / LICITAÇÃO",
-   "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE LINK DE INTERNET BANDA LARGA",
-   "modalidade": "Dispensa",
-   "modalidadeId": 8,
-   "modoDisputa": "Não se aplica",
-   "numeroCompra": "16",
-   "processo": "17/2024",
-   "valorEstimado": 4661.44,
-   "valorHomologado": 4661.44,
-   "publicacao": "2026-11-27T13:55:23",
-   "abertura": null,
-   "encerramento": null,
-   "atualizacao": "2026-11-27T13:55:26",
-   "situacao": "Divulgada no PNCP",
-   "srp": false,
-   "amparoLegal": "Lei 14.133/2021, Art. 75, II",
-   "linkOrigem": "https://www.camarapp.sp.gov.br/portal/editais/0/1/466",
-   "urlPncp": "https://pncp.gov.br/app/editais/50486778000120/2024/1",
-   "ano": 2024,
-   "sequencial": 1
   },
   {
    "id": "47970769000104-1-000618/2026",
