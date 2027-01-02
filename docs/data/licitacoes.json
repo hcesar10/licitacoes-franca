@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T14:59:28-03:00",
+ "atualizadoEm": "2027-01-01T22:45:55-03:00",
  "ultimaColeta": {
   "de": "20261230",
   "ate": "20270101",
@@ -16,7 +16,7 @@
    "nome": "Franca",
    "ibge": "3516200",
    "uf": "SP",
-   "total": 144
+   "total": 143
   },
   {
    "nome": "Cristais Paulista",
@@ -3757,34 +3757,6 @@
    "urlPncp": "https://pncp.gov.br/app/editais/45317955000105/2026/173",
    "ano": 2026,
    "sequencial": 173
-  },
-  {
-   "id": "47987136000109-1-000454/2026",
-   "municipio": "Franca",
-   "ibge": "3516200",
-   "uf": "SP",
-   "orgao": "CENTRO UNIVERSITARIO MUNICIPAL DE FRANCA",
-   "cnpj": "47987136000109",
-   "unidade": "CENTRO UNIVERSITARIO DE FRANCA",
-   "objeto": "AQUISIÇÃO DE MATERIAIS DE CONSUMO PARA A SALA DA IMPERA",
-   "modalidade": "Dispensa",
-   "modalidadeId": 8,
-   "modoDisputa": "Não se aplica",
-   "numeroCompra": "00325",
-   "processo": "00460/2026",
-   "valorEstimado": 5991.55,
-   "valorHomologado": null,
-   "publicacao": "2026-12-02T15:29:30",
-   "abertura": null,
-   "encerramento": null,
-   "atualizacao": "2026-12-02T15:29:30",
-   "situacao": "Divulgada no PNCP",
-   "srp": false,
-   "amparoLegal": "Lei 14.133/2021, Art. 75, II",
-   "linkOrigem": null,
-   "urlPncp": "https://pncp.gov.br/app/editais/47987136000109/2026/454",
-   "ano": 2026,
-   "sequencial": 454
   },
   {
    "id": "47970769000104-1-000625/2026",
